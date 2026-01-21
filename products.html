@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | Al-Amin Block Factory</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="fas fa-cubes text-primary-custom me-2 fs-3"></i>
+                <span class="fw-bold fs-4 text-secondary">AL-AMIN</span>
+            </a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="quality.html">Quality</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <a href="order.html" class="btn btn-primary ms-lg-3">Order Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="py-5 bg-dark text-white text-center"
+        style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(image/block5.jpg) center/cover;">
+        <div class="container py-4">
+            <h1 class="display-4 fw-bold">Our Concrete Products</h1>
+            <p class="lead">Machine-made precision for every construction need.</p>
+        </div>
+    </header>
+
+    <!-- Products Filter & Search -->
+    <section class="py-4 bg-light border-bottom">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <div class="input-group">
+                        <span class="input-group-text bg-white border-end-0"><i
+                                class="fas fa-search text-muted"></i></span>
+                        <input type="text" id="product-search" class="form-control border-start-0 ps-0"
+                            placeholder="Search by block name or size...">
+                    </div>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="btn-group" role="group">
+                        <button type="button" class="btn btn-outline-secondary active"
+                            onclick="filterProducts('all')">All</button>
+                        <button type="button" class="btn btn-outline-secondary"
+                            onclick="filterProducts('hollow')">Hollow</button>
+                        <button type="button" class="btn btn-outline-secondary"
+                            onclick="filterProducts('solid')">Solid</button>
+                        <button type="button" class="btn btn-outline-secondary"
+                            onclick="filterProducts('load-bearing')">Load-Bearing</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-4" id="products-container">
+                <!-- Product 1 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="hollow">
+                    <div class="custom-card product-card h-100">
+                        <img src="image/block6.jpg" class="card-img-top" alt="Hollow Block"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <span class="badge bg-primary-custom mb-2">Hollow Block</span>
+                            <h5 class="card-title">6" Hollow Block</h5>
+                            <ul class="list-unstyled small text-muted mb-3">
+                                <li><strong>Size:</strong> 6" x 8" x 16"</li>
+                                <li><strong>Strength:</strong> 1200 PSI</li>
+                                <li><strong>Min Order:</strong> 500 Blocks</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-primary-dark">Rs. 45 <small
+                                        class="fs-6 text-muted">/block</small></span>
+                                <a href="order.html?product=6-hollow" class="btn btn-sm btn-dark">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="hollow">
+                    <div class="custom-card product-card h-100">
+                        <img src="image/block7.jpg" class="card-img-top" alt="Hollow Block"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <span class="badge bg-primary-custom mb-2">Hollow Block</span>
+                            <h5 class="card-title">8" Hollow Block</h5>
+                            <ul class="list-unstyled small text-muted mb-3">
+                                <li><strong>Size:</strong> 8" x 8" x 16"</li>
+                                <li><strong>Strength:</strong> 1500 PSI</li>
+                                <li><strong>Min Order:</strong> 400 Blocks</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-primary-dark">Rs. 55 <small
+                                        class="fs-6 text-muted">/block</small></span>
+                                <a href="order.html?product=8-hollow" class="btn btn-sm btn-dark">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="solid">
+                    <div class="custom-card product-card h-100">
+                        <img src="image/block8.jpg" class="card-img-top" alt="Solid Block"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <span class="badge bg-secondary mb-2">Solid Block</span>
+                            <h5 class="card-title">Solid Concrete Block</h5>
+                            <ul class="list-unstyled small text-muted mb-3">
+                                <li><strong>Size:</strong> 4" x 8" x 12"</li>
+                                <li><strong>Strength:</strong> 2500 PSI</li>
+                                <li><strong>Min Order:</strong> 1000 Blocks</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-primary-dark">Rs. 35 <small
+                                        class="fs-6 text-muted">/block</small></span>
+                                <a href="order.html?product=solid" class="btn btn-sm btn-dark">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="load-bearing">
+                    <div class="custom-card product-card h-100">
+                        <img src="image/block9.jpg" class="card-img-top" alt="Load-Bearing Block"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <span class="badge bg-danger mb-2">Heavy Duty</span>
+                            <h5 class="card-title">Load-Bearing Block</h5>
+                            <ul class="list-unstyled small text-muted mb-3">
+                                <li><strong>Size:</strong> 10" x 8" x 16"</li>
+                                <li><strong>Strength:</strong> 3500+ PSI</li>
+                                <li><strong>Min Order:</strong> 200 Blocks</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-primary-dark">Rs. 85 <small
+                                        class="fs-6 text-muted">/block</small></span>
+                                <a href="order.html?product=load-bearing" class="btn btn-sm btn-dark">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-5">
+        <div class="container text-center py-4 border-top">
+            <p class="mb-0 text-white-50">&copy; 2026 Al-Amin Block Factory – All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp FAB -->
+    <a href="https://wa.me/923000000000" class="whatsapp-fab" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function filterProducts(category) {
+            const items = document.querySelectorAll('.product-item');
+            const btns = document.querySelectorAll('.btn-group .btn');
+
+            btns.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+    <script src="main.js"></script>
+</body>
+
+</html>
